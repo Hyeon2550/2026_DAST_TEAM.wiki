@@ -25,7 +25,7 @@ _(변동사항이 있을 수 있습니다.)_
 
 ## 진행상황
 
-[2주차 ]
+[2주차 ] (https://github.com/Hyeon2550/2026_DAST_TEAM/wiki/2%EC%A3%BC%EC%B0%A8)
 
 [3주차 ]
 
