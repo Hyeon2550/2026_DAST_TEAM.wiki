@@ -1,4 +1,4 @@
-# Vulhub를 활용한 ai pentester
+# Vulhub를 활용한 Ai Pentester
 
 ## 조원 구성
 
@@ -33,6 +33,6 @@ _(변동사항이 있을 수 있습니다.)_
 
 ## 주제
 
-Vulhub를 활용한 ai pentester
+Vulhub를 활용한 Ai Pentester
 
 ---
