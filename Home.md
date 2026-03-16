@@ -1,4 +1,4 @@
-# Dynamic Application Security Testing
+# Vulhub를 활용한 ai pentester
 
 ## 조원 구성
 
@@ -33,6 +33,6 @@ _(변동사항이 있을 수 있습니다.)_
 
 ## 주제
 
-Dynamic Application Security Testing(블랙박스 기반 웹 애플리케이션 취약점 자동 분석 시스템)
+Vulhub를 활용한 ai pentester
 
 ---
